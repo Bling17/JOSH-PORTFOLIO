@@ -2,3 +2,34 @@ User-agent: *
 Allow: /
 
 Sitemap: https://bling17.github.io/JOSH-PORTFOLIO/sitemap.xml
+# General search engine crawlers
+User-agent: *
+Allow: /
+
+# OpenAI training crawler
+User-agent: GPTBot
+Disallow: /
+
+# OpenAI search crawler
+User-agent: OAI-SearchBot
+Disallow: /
+
+# Google AI training crawler
+User-agent: Google-Extended
+Disallow: /
+
+# Common AI crawlers
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
