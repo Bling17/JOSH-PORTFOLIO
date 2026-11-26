@@ -159,9 +159,9 @@
         </div>
 
         <div class="service-card reveal reveal-delay-4">
-            <div class="icon"><i class="fas fa-film"></i></div>
-            <h3>AI Video Creation</h3>
-            <p>AI-powered promotional videos, product visuals and creative content designed for brands and digital campaigns.</p>
+            <div class="icon"><i class="fas fa-video"></i></div>
+            <h3>AI Video Editor</h3>
+            <p>I create engaging promotional videos, cinematic visuals, and AI-powered content for brands and businesses. I combine AI-generated visuals, storytelling, voiceovers, motion graphics, and professional editing to turn creative concepts into compelling video content.</p>
             <span class="service-num">04</span>
         </div>
     </div>
@@ -270,44 +270,57 @@
 
     <div class="creative-grid">
         <div class="creative-card reveal reveal-delay-1">
-            <div class="creative-thumb">
-                <span>Thumbnail Coming Soon</span>
+            <div class="creative-player">
+                <iframe
+                    src="https://drive.google.com/file/d/1hKZJ1cJ4uYnLc0nNkUVn_7PVrwGc8yav/preview"
+                    title="Technology Meets Creativity — personal brand commercial"
+                    loading="lazy"
+                    allow="fullscreen; picture-in-picture; encrypted-media"
+                    allowfullscreen>
+                </iframe>
             </div>
             <div class="creative-content">
                 <span class="project-number">01</span>
-                <h3>Brand Promotional Video</h3>
-                <p>Concept-driven promotional content designed for digital storytelling, product visibility and audience engagement.</p>
-                <div class="project-links">
-                    <button type="button" class="project-link disabled" aria-label="Video not available yet">View Video</button>
+                <span class="creative-category">Personal Brand Commercial</span>
+                <h3>Technology Meets Creativity</h3>
+                <p>A cinematic personal brand advert introducing Rowland Joshua Osagie as a Full Stack Web Developer and AI Video Editor. It showcases the combination of software development, AI-generated visuals, video editing and creative storytelling.</p>
+                <div class="project-tech" aria-label="Tools used">
+                    <span>Google Flow</span>
+                    <span>ElevenLabs</span>
+                    <span>CapCut</span>
                 </div>
+                <p class="creative-role"><strong>Role:</strong> Concept Development, AI Video Generation, Voiceover Direction and Video Editing.</p>
             </div>
         </div>
 
         <div class="creative-card reveal reveal-delay-2">
-            <div class="creative-thumb">
-                <span>Thumbnail Coming Soon</span>
+            <div class="creative-player">
+                <video
+                    src="assets/videos/the-last-memory.mp4"
+                    poster="assets/images/the-last-memory.jpg"
+                    width="1280"
+                    height="720"
+                    controls
+                    playsinline
+                    preload="none"
+                    aria-label="The Last Memory video">
+                </video>
+                <button class="creative-play-button" type="button" aria-label="Play The Last Memory">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                </button>
+                <span class="creative-play-status" aria-live="polite"></span>
             </div>
             <div class="creative-content">
                 <span class="project-number">02</span>
-                <h3>AI Product Advertisement</h3>
-                <p>Short-form advertising concepts and motion-first creative assets for showcasing products in a digital-first market.</p>
-                <div class="project-links">
-                    <button type="button" class="project-link disabled" aria-label="Project not available yet">View Project</button>
+                <span class="creative-category">Original Anime Short Film</span>
+                <h3>The Last Memory</h3>
+                <p>A cinematic dark-fantasy anime short film exploring memory, sacrifice and the emotional cost of saving another person's life.</p>
+                <div class="project-tech" aria-label="Tools used">
+                    <span>Google Flow</span>
+                    <span>AI-assisted storytelling</span>
+                    <span>CapCut</span>
                 </div>
-            </div>
-        </div>
-
-        <div class="creative-card reveal reveal-delay-3">
-            <div class="creative-thumb">
-                <span>Thumbnail Coming Soon</span>
-            </div>
-            <div class="creative-content">
-                <span class="project-number">03</span>
-                <h3>Animated Content</h3>
-                <p>Exploratory motion and visual storytelling work focused on modern formats, pacing and brand communication.</p>
-                <div class="project-links">
-                    <button type="button" class="project-link disabled" aria-label="Animated content not available yet">View Project</button>
-                </div>
+                <p class="creative-role"><strong>Role:</strong> Story Development, Character Direction, AI Video Generation and Video Editing.</p>
             </div>
         </div>
     </div>
@@ -317,26 +330,38 @@
     <div class="toolkit-process-wrapper">
         <div class="toolkit-col">
             <h2 class="title reveal">Technology Toolkit</h2>
-            <div class="toolkit-grid">
-                <div class="toolkit-badge"><i class="fab fa-html5"></i> HTML5</div>
-                <div class="toolkit-badge"><i class="fab fa-css3-alt"></i> CSS3</div>
-                <div class="toolkit-badge"><i class="fab fa-js"></i> JavaScript</div>
-                <div class="toolkit-badge"><i class="fas fa-code"></i> TypeScript</div>
-                <div class="toolkit-badge"><i class="fab fa-react"></i> React</div>
-                <div class="toolkit-badge"><i class="fas fa-cube"></i> Next.js</div>
-                <div class="toolkit-badge"><i class="fab fa-node-js"></i> Node.js</div>
-                <div class="toolkit-badge"><i class="fas fa-server"></i> Next.js API Routes</div>
-                <div class="toolkit-badge"><i class="fas fa-database"></i> PostgreSQL</div>
-                <div class="toolkit-badge"><i class="fas fa-table"></i> Prisma ORM</div>
-                <div class="toolkit-badge"><i class="fas fa-credit-card"></i> Paystack</div>
-                <div class="toolkit-badge"><i class="fab fa-git-alt"></i> Git</div>
-                <div class="toolkit-badge"><i class="fab fa-github"></i> GitHub</div>
-                <div class="toolkit-badge"><i class="fas fa-code"></i> VS Code</div>
-                <div class="toolkit-badge"><i class="fas fa-cloud"></i> Vercel</div>
-                <div class="toolkit-badge"><i class="fas fa-globe"></i> GitHub Pages</div>
-                <div class="toolkit-badge"><i class="fas fa-robot"></i> ChatGPT</div>
-                <div class="toolkit-badge"><i class="fas fa-robot"></i> Codex</div>
-                <div class="toolkit-badge"><i class="fas fa-wand-sparkles"></i> GitHub Copilot</div>
+            <div class="toolkit-group">
+                <h3 class="toolkit-group-title">Web Development</h3>
+                <div class="toolkit-grid">
+                    <div class="toolkit-badge"><i class="fab fa-html5"></i> HTML5</div>
+                    <div class="toolkit-badge"><i class="fab fa-css3-alt"></i> CSS3</div>
+                    <div class="toolkit-badge"><i class="fab fa-js"></i> JavaScript</div>
+                    <div class="toolkit-badge"><i class="fas fa-code"></i> TypeScript</div>
+                    <div class="toolkit-badge"><i class="fab fa-react"></i> React</div>
+                    <div class="toolkit-badge"><i class="fas fa-cube"></i> Next.js</div>
+                    <div class="toolkit-badge"><i class="fab fa-node-js"></i> Node.js</div>
+                    <div class="toolkit-badge"><i class="fas fa-server"></i> Next.js API Routes</div>
+                    <div class="toolkit-badge"><i class="fas fa-database"></i> PostgreSQL</div>
+                    <div class="toolkit-badge"><i class="fas fa-table"></i> Prisma ORM</div>
+                    <div class="toolkit-badge"><i class="fas fa-credit-card"></i> Paystack</div>
+                    <div class="toolkit-badge"><i class="fab fa-git-alt"></i> Git</div>
+                    <div class="toolkit-badge"><i class="fab fa-github"></i> GitHub</div>
+                    <div class="toolkit-badge"><i class="fas fa-code"></i> VS Code</div>
+                    <div class="toolkit-badge"><i class="fas fa-cloud"></i> Vercel</div>
+                    <div class="toolkit-badge"><i class="fas fa-globe"></i> GitHub Pages</div>
+                    <div class="toolkit-badge"><i class="fas fa-robot"></i> ChatGPT</div>
+                    <div class="toolkit-badge"><i class="fas fa-robot"></i> Codex</div>
+                    <div class="toolkit-badge"><i class="fas fa-wand-sparkles"></i> GitHub Copilot</div>
+                </div>
+            </div>
+            <div class="toolkit-group">
+                <h3 class="toolkit-group-title">Creative Production</h3>
+                <div class="toolkit-grid">
+                    <div class="toolkit-badge"><i class="fas fa-wand-magic-sparkles"></i> Google Flow</div>
+                    <div class="toolkit-badge"><i class="fas fa-robot"></i> Grok</div>
+                    <div class="toolkit-badge"><i class="fas fa-clapperboard"></i> CapCut</div>
+                    <div class="toolkit-badge"><i class="fas fa-wave-square"></i> ElevenLabs</div>
+                </div>
             </div>
         </div>
 
@@ -385,6 +410,15 @@
             </div>
             <h3>Independent Projects</h3>
             <p>Building responsive web applications and digital products across frontend and backend development, including APIs, databases, authentication, payment integration and role-based application workflows.</p>
+        </article>
+        <article class="experience-card reveal reveal-delay-2">
+            <div class="experience-top">
+                <span class="role-name">AI Video Editor</span>
+                <span class="experience-date">2026 &ndash; Present</span>
+            </div>
+            <h3>Eden Group</h3>
+            <p>Creating AI-powered promotional videos, product advertisements, and cinematic visual content for brands. Responsible for developing visual concepts, writing detailed generation prompts, directing AI-generated scenes, and editing videos with motion graphics and compelling calls to action.</p>
+            <p class="experience-tools"><strong>Tools:</strong> Google Flow, Grok, CapCut, ElevenLabs.</p>
         </article>
     </div>
 </section>

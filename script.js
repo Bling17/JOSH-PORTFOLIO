@@ -25,6 +25,37 @@ if (menuBtn && nav) {
     });
 }
 
+const creativeVideos = document.querySelectorAll(".creative-player video");
+creativeVideos.forEach((video) => {
+    const player = video.closest(".creative-player");
+    const playButton = player.querySelector(".creative-play-button");
+    const playbackStatus = player.querySelector(".creative-play-status");
+
+    if (!video || !playButton || !playbackStatus) return;
+
+    playButton.addEventListener("click", () => {
+        playbackStatus.textContent = "";
+        video.play().catch(() => {
+            playButton.hidden = false;
+            playbackStatus.textContent = "Playback could not start. Check that the MP4 file is present and try again.";
+        });
+    });
+
+    video.addEventListener("play", () => {
+        playButton.hidden = true;
+        playbackStatus.textContent = "";
+    });
+
+    video.addEventListener("ended", () => {
+        playButton.hidden = false;
+    });
+
+    video.addEventListener("error", () => {
+        playButton.hidden = false;
+        playbackStatus.textContent = `Video unavailable. Add ${video.getAttribute("src")} to enable playback.`;
+    });
+});
+
 const sections = document.querySelectorAll("section[id]");
 const navigationLinks = document.querySelectorAll("nav a");
 
